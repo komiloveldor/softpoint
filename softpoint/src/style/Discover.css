@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Discover {
+    max-width: 1920px;
+    margin-top: 20px;
+    background: url(./public/images/light.png) 90% -0.1% no-repeat, url(./public/images/yumoloq.png)51% -36% no-repeat;
+    margin-left: 50px;
+}
+
+.Discover-cont h1 {
+    font-size: 50px;
+}
+
+.Discover-cont p {
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.Discover-cont-item {
+    background: url(./public/images/user.png) 54% +10% no-repeat, url(./public/images/Group\ 64.png) 110% -80px no-repeat;
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.Discover-cont-item p {
+    font-size: 18px;
+}
