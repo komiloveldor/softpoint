@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+.header{
+    background:  url(/public/images/lk.png) 750px 110px no-repeat , url(/public/images/cvb.png) 1220px 450px no-repeat;
+    
+}
+.nav img{
+    margin-left: 50px
+}
+.nav-list{
+    display: flex;
+    gap: 30px;
+    color: #68766b;
+    margin-top: -105px;
+    margin-left: 500px;
+}
+.nav-list h3{
+    font-size: 20px;
+    margin-left: 250px;
+}
+.nav-list button{
+    color: #ffffff;
+    background-color: #F44545;
+    width: 80px;
+    height: 40px;
+    margin-top: -9px;
+}
+.hero{
+    margin-top: 200px;
+    margin-left: 125px;
+    font-size: 25px;
+    font-weight: 500;
+}
+.hero h3{
+    margin-top: 20px;
+    font-size: 35px;
+    font-weight: 900;
+    color: rgb(98, 202, 113);
+}
+.hero h4{
+    width: 509px;
+    height: 68px;
+    font-weight: 200;
+    margin-top: 20px;
+    color: #68766b;
+}
+.hero-logo img{
+    margin-left: 85px;
+}
+.logo{
+    margin-left: 130px;
+    display: flex;
+    gap: 50px;
+}
+.logos{
+    margin-top: -400px;
+    margin-left: 800px;
+}
+.logoss{
+     margin-top: -300px;
+    margin-left: 850px;
+}
+.login img{
+     margin-top: -900px;
+    margin-left: 858px;
+}
+.gogle{
+   display: flex;
+ margin-top: 140px;
+ margin-left: 160px;
+   gap: 150px;
+
+}
