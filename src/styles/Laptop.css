@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #ace6d3;
+}
+.Laptop{
+    width: 100%;
+    height: 643px;
+}
+.word{
+    font-size: 45px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 228px;
+    margin-top: 150px;
+}
+.text{
+    width: 480px;
+    height: 150px;
+    margin-left: 228px;
+    margin-top: 20px;
+}
+.dowland-btn{
+    width: 216px;
+    height: 62px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    background: #F44545;
+    border: none;
+    border-radius: 6px;
+    margin-left: 228px;
+}
+.lap img{
+    width: 965px;
+    height: 643px;
+    margin-left: 663px;
+    margin-top: -480px;
+}
