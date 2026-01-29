@@ -1,0 +1,131 @@
+body{
+    width: 1600px;
+    height: 2000px;
+    background: grey;
+}
+.plan h2{
+    margin-left: 15pc;
+    font-size: 45px;
+}
+.plan p{
+    margin-left: 15pc;
+    font-size: 18px;
+}
+.rejim{
+    display: flex;
+    gap: 2pc;
+    margin-left: 29pc;
+}
+.rejim h3{
+    font-size: 20px;
+}
+.rejim-img{
+    width: 58px;
+    height: 29px;
+    margin-top: 20px;
+}
+.rejim-ikki{
+    transform: translate(5px, -30px);
+}
+.discount{
+    margin-top: 12px;
+    margin-left: 16pc;
+}
+.place-bar{
+    margin-top: 5pc;
+}
+.up{
+    margin-left: 22pc;
+}
+.kartalar{
+    display: flex;
+}
+.cards{
+    z-index: 3;
+    position: absolute;
+    display: flex;
+    gap: 2pc;
+    margin-top: 3pc;
+    margin-left: 24pc;
+}
+.cards h1{
+    font-size: 20px;
+    color: grey;
+}
+.cards h4{
+    font-size: 43px;
+    color: #021206;
+}
+.cards h6{
+    justify-items: start;
+}
+.cards-left{
+    border: 1px solid grey;
+    border-radius: 15px;
+    width: 361px;
+    height: 604px;
+    background: #FFFFFF;
+}
+.cards-mid{
+    border: 1px solid grey;
+    border-radius: 15px;
+    width: 361px;
+    height: 604px;
+    background: #FFFFFF;
+}
+.cards-right{
+    border: 1px solid grey;
+    border-radius: 15px;
+    width: 361px;
+    height: 604px;
+    background: #FFFFFF;
+}
+.malla-top{
+    transform: translate(15pc,12pc);
+    position: relative;
+}
+.yashil-top{
+    z-index: 1;
+    position: relative;
+    transform: translate(68pc,12pc);
+}
+.lines{
+    flex-direction: column;  
+}
+.line{
+    width: 361px;
+    border: 2px solid grey;
+    display: flex;
+    gap: 3pc;
+}
+.line img{
+    width: 18px;
+    height: 18px;
+    object-fit: cover;
+    margin-top: 15px;
+}
+.text{
+    display: flex;
+    gap: 3pc;
+}
+.lines img{
+    margin-left: 1pc;
+}
+.cards button{
+    width: 239px;
+    height: 60px;
+    
+    margin-top: 2pc;
+    border: 1px solid red;
+}
+.left-button{
+    color: red;
+}
+.mid-button{
+    color: white;
+    background: red;
+    border: white;
+}
+.right-button{
+    color: red;
+}

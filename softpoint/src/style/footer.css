@@ -1,0 +1,33 @@
+body{
+    width: 1600px;
+    height: 700px;
+}
+.footer{
+    display: flex;
+    margin-top: 30pc;
+    margin-left: 25pc;
+    gap: 8pc;
+}
+.footer h1{
+    white-space: nowrap;
+    font-size: 21px;
+}
+.footer h4{
+    font-size: 16px;
+    white-space: nowrap;
+}
+.footer h5{
+    font-size: 16px;
+    white-space: nowrap;
+}
+.footer-text{
+    width: 244px;
+    height: 110px;
+}
+.softpoint{
+    transform: translate(0px, -3.5pc);
+}
+.cd{
+    font-size: 20px;
+    margin-top: -3pc;
+}
